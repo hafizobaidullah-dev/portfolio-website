@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hafiz Obaidullah – BS Computer Science Student & Aspiring Full Stack Developer from UCP, Pakistan." />
+  <meta name="keywords" content="Hafiz Obaidullah, Full Stack Developer, WordPress Developer, Web Developer, Pakistan, UCP" />
+  <meta name="author" content="Hafiz Obaidullah" />
+  <title>Hafiz Obaidullah | Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-mode" data-theme="dark">
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">HO</div>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+      <p class="loader-text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-text">HO</span>
+        <span class="logo-dot"></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+    <div class="hero-glow"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge reveal-fade">
+          <span class="badge-dot"></span>
+          Available for Work
+        </div>
+        <h1 class="hero-name reveal-up">
+          Hafiz <span class="gradient-text">Obaidullah</span>
+        </h1>
+        <div class="hero-role reveal-up">
+          <span class="role-static">I'm a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-tagline reveal-up">
+          Building Modern Web Applications & Software Solutions.
+        </p>
+        <div class="hero-buttons reveal-up">
+          <a href="#projects" class="btn btn-primary ripple">
+            <i class="fas fa-rocket"></i> View Projects
+          </a>
+          <a href="#" class="btn btn-outline ripple" id="downloadCV">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+          <a href="#contact" class="btn btn-ghost ripple">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-social reveal-fade">
+          <a href="https://github.com/hafizobaidullah-dev" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/hafiz-obaidullah-38b2b3417" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:obaidullahshafique654@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+923355090808" class="social-icon" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal-fade">
+        <div class="profile-ring-outer">
+          <div class="profile-ring-mid">
+            <div class="profile-ring-inner">
+              <div class="profile-image-wrap">
+                <img src="WhatsApp Image 2026-06-28 at 7.50.40 PM.jpeg" alt="Hafiz Obaidullah" class="profile-img" />
+                <div class="profile-glow"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-badge badge-cgpa">
+          <i class="fas fa-star"></i>
+          <span>CGPA 3.76</span>
+        </div>
+        <div class="floating-badge badge-merit">
+          <i class="fas fa-award"></i>
+          <span>Merit Scholar</span>
+        </div>
+        <div class="floating-badge badge-projects">
+          <i class="fas fa-code"></i>
+          <span>6+ Projects</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section" id="about">
+    <div class="section-divider"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Passionate student, builder, and lifelong learner.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-side reveal-left">
+          <div class="about-img-wrap">
+            <img src="WhatsApp Image 2026-06-28 at 7.50.40 PM.jpeg" alt="Hafiz Obaidullah" class="about-img" />
+            <div class="about-img-frame"></div>
+          </div>
+          <div class="about-stats-grid">
+            <div class="stat-card glass">
+              <span class="stat-num gradient-text">3.76</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num gradient-text">50%</span>
+              <span class="stat-label">Scholarship</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num gradient-text">6+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-num gradient-text">4th</span>
+              <span class="stat-label">Semester</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-side reveal-right">
+          <h3 class="about-heading">BS Computer Science Student & Aspiring Full Stack Developer</h3>
+          <p class="about-para">
+            I'm a BS Computer Science student at the <strong>University of Central Punjab (UCP)</strong>, maintaining an impressive CGPA of <strong>3.76</strong> and holding a prestigious <strong>50% Merit Scholarship</strong> — a recognition of both academic dedication and consistent performance.
+          </p>
+          <p class="about-para">
+            I thrive on building real-world software solutions and modern web experiences. With hands-on proficiency in <strong>C++, HTML, CSS, JavaScript, PHP,</strong> and <strong>WordPress</strong>, I bridge the gap between design and functionality to craft products that genuinely matter.
+          </p>
+          <p class="about-para">
+            Currently expanding my stack with <strong>React.js, Node.js, Python,</strong> and advanced full-stack development — driven by a genuine curiosity about how things are built and a desire to push the boundaries of what's possible.
+          </p>
+          <p class="about-para">
+            My deeper interests span software engineering, research, and artificial intelligence. I believe the most impactful products are built at the intersection of strong fundamentals and creative thinking — and that's exactly where I aim to work.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Software Engineering</span>
+            <span class="tag">Web Development</span>
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Open Source</span>
+          </div>
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary ripple"><i class="fas fa-paper-plane"></i> Let's Talk</a>
+            <a href="#" class="btn btn-outline ripple" id="downloadCV2"><i class="fas fa-download"></i> Resume</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Academic Background</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="tl-header">
+              <div>
+                <span class="tl-period">2024 – 2028 (Expected)</span>
+                <h3 class="tl-title">BS Computer Science</h3>
+                <p class="tl-institution"><i class="fas fa-university"></i> University of Central Punjab (UCP)</p>
+              </div>
+              <div class="tl-badge">Current</div>
+            </div>
+            <div class="tl-details">
+              <div class="tl-detail-item">
+                <i class="fas fa-star"></i>
+                <span>CGPA: <strong>3.76 / 4.00</strong></span>
+              </div>
+              <div class="tl-detail-item">
+                <i class="fas fa-award"></i>
+                <span>50% Merit Scholarship</span>
+              </div>
+              <div class="tl-detail-item">
+                <i class="fas fa-layer-group"></i>
+                <span>4th Semester</span>
+              </div>
+              <div class="tl-detail-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Lahore, Pakistan</span>
+              </div>
+            </div>
+            <div class="tl-courses">
+              <span class="course-tag">Data Structures</span>
+              <span class="course-tag">OOP</span>
+              <span class="course-tag">Web Development</span>
+              <span class="course-tag">Algorithms</span>
+              <span class="course-tag">Database Systems</span>
+            </div>
+            <div class="tl-progress-wrap">
+              <div class="tl-progress-label">
+                <span>Degree Progress</span>
+                <span>50%</span>
+              </div>
+              <div class="tl-bar"><div class="tl-bar-fill" style="width:50%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="timeline-card glass">
+            <div class="tl-header">
+              <div>
+                <span class="tl-period">Pre-University</span>
+                <h3 class="tl-title">Intermediate (FSc Pre-Engineering)</h3>
+                <p class="tl-institution"><i class="fas fa-school"></i> Rawalpindi, Pakistan</p>
+              </div>
+              <div class="tl-badge completed">Completed</div>
+            </div>
+            <div class="tl-details">
+              <div class="tl-detail-item"><i class="fas fa-check-circle"></i><span>Mathematics, Physics, Computer Science</span></div>
+              <div class="tl-detail-item"><i class="fas fa-map-marker-alt"></i><span>Rawalpindi, Pakistan</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-filter reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="languages">Languages</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="cs">CS Concepts</button>
+        <button class="filter-btn" data-filter="tools">Tools</button>
+        <button class="filter-btn" data-filter="learning">Learning</button>
+      </div>
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Languages -->
+        <div class="skill-card glass" data-category="languages">
+          <div class="skill-icon"><i class="fab fa-cuttlefish"></i></div>
+          <h4>C++</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"><div class="skill-bar-fill"></div></div><span>85%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="languages">
+          <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+          <h4>JavaScript</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"><div class="skill-bar-fill"></div></div><span>75%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="languages">
+          <div class="skill-icon"><i class="fab fa-html5"></i></div>
+          <h4>HTML5</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="90"><div class="skill-bar-fill"></div></div><span>90%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="languages">
+          <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+          <h4>CSS3</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"><div class="skill-bar-fill"></div></div><span>88%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="languages">
+          <div class="skill-icon"><i class="fab fa-php"></i></div>
+          <h4>PHP</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="70"><div class="skill-bar-fill"></div></div><span>70%</span></div>
+        </div>
+        <!-- Web Dev -->
+        <div class="skill-card glass" data-category="web">
+          <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h4>Responsive Design</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="88"><div class="skill-bar-fill"></div></div><span>88%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="web">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h4>DOM Manipulation</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"><div class="skill-bar-fill"></div></div><span>80%</span></div>
+        </div>
+        <div class="skill-card glass learning" data-category="web">
+          <div class="skill-icon"><i class="fab fa-react"></i></div>
+          <h4>React.js <span class="learning-badge">Learning</span></h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="40"><div class="skill-bar-fill"></div></div><span>40%</span></div>
+        </div>
+        <div class="skill-card glass learning" data-category="web">
+          <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+          <h4>Node.js <span class="learning-badge">Learning</span></h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="35"><div class="skill-bar-fill"></div></div><span>35%</span></div>
+        </div>
+        <!-- CS Concepts -->
+        <div class="skill-card glass" data-category="cs">
+          <div class="skill-icon"><i class="fas fa-cubes"></i></div>
+          <h4>OOP</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"><div class="skill-bar-fill"></div></div><span>85%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="cs">
+          <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+          <h4>Data Structures</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="78"><div class="skill-bar-fill"></div></div><span>78%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="cs">
+          <div class="skill-icon"><i class="fas fa-file-alt"></i></div>
+          <h4>File Handling</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="82"><div class="skill-bar-fill"></div></div><span>82%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="cs">
+          <div class="skill-icon"><i class="fas fa-sitemap"></i></div>
+          <h4>Algorithm Design</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="75"><div class="skill-bar-fill"></div></div><span>75%</span></div>
+        </div>
+        <!-- Tools -->
+        <div class="skill-card glass" data-category="tools">
+          <div class="skill-icon"><i class="fab fa-wordpress"></i></div>
+          <h4>WordPress</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"><div class="skill-bar-fill"></div></div><span>80%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="tools">
+          <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+          <h4>Git</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="70"><div class="skill-bar-fill"></div></div><span>70%</span></div>
+        </div>
+        <div class="skill-card glass" data-category="tools">
+          <div class="skill-icon"><i class="fas fa-palette"></i></div>
+          <h4>Canva</h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="85"><div class="skill-bar-fill"></div></div><span>85%</span></div>
+        </div>
+        <!-- Learning -->
+        <div class="skill-card glass learning" data-category="learning">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <h4>Python <span class="learning-badge">Learning</span></h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="30"><div class="skill-bar-fill"></div></div><span>30%</span></div>
+        </div>
+        <div class="skill-card glass learning" data-category="learning">
+          <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+          <h4>Full Stack Dev <span class="learning-badge">Learning</span></h4>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="45"><div class="skill-bar-fill"></div></div><span>45%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">What I've built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">A selection of real-world applications and solutions.</p>
+      </div>
+      <div class="projects-filter reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="cpp">C++</button>
+        <button class="filter-btn" data-filter="wordpress">WordPress</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Project 1 -->
+        <div class="project-card glass reveal-up" data-category="web">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#2563eb22,#7c3aed33)">
+              <i class="fas fa-store" style="font-size:3rem;color:#2563eb"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-primary ripple" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/hafizobaidullah-dev" class="btn btn-sm btn-outline ripple" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Online Perfume Store</h3>
+            <p class="project-desc">Responsive e-commerce website featuring modern UI, interactive product listings, smooth animations, and an engaging shopping experience built from scratch.</p>
+            <div class="project-tags">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass reveal-up" data-category="cpp">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#06b6d422,#2563eb33)">
+              <i class="fas fa-university" style="font-size:3rem;color:#06b6d4"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-primary ripple" target="_blank"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="https://github.com/hafizobaidullah-dev" class="btn btn-sm btn-outline ripple" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Bank Management System</h3>
+            <p class="project-desc">Full-featured banking application supporting account creation, deposits, withdrawals, secure persistent record storage, and comprehensive transaction management.</p>
+            <div class="project-tags">
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">OOP</span>
+              <span class="tech-tag">File Handling</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass reveal-up" data-category="cpp">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#7c3aed22,#06b6d433)">
+              <i class="fas fa-boxes" style="font-size:3rem;color:#7c3aed"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-primary ripple" target="_blank"><i class="fas fa-external-link-alt"></i> Preview</a>
+              <a href="https://github.com/hafizobaidullah-dev" class="btn btn-sm btn-outline ripple" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Inventory Management System</h3>
+            <p class="project-desc">Efficient stock tracking application with optimized data structure implementation, inventory updates, and structured record storage for reliable management.</p>
+            <div class="project-tags">
+              <span class="tech-tag">C++</span>
+              <span class="tech-tag">Data Structures</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass reveal-up featured" data-category="wordpress">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#2563eb33,#06b6d422)">
+              <i class="fab fa-wordpress" style="font-size:3rem;color:#2563eb"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-primary ripple" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/hafizobaidullah-dev" class="btn btn-sm btn-outline ripple" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-featured-badge">Featured</div>
+            <h3 class="project-title">WordPress Student Management Plugin</h3>
+            <p class="project-desc">CRUD-based student management plugin for WordPress featuring an admin-friendly dashboard, record management, and seamless integration with the WordPress ecosystem.</p>
+            <div class="project-tags">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card glass reveal-up" data-category="wordpress">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#06b6d433,#7c3aed22)">
+              <i class="fas fa-calculator" style="font-size:3rem;color:#06b6d4"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-primary ripple" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/hafizobaidullah-dev" class="btn btn-sm btn-outline ripple" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Calculator Plugin</h3>
+            <p class="project-desc">Fully interactive calculator plugin seamlessly integrated into WordPress websites, offering a clean UI and responsive design for any page or post.</p>
+            <div class="project-tags">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card glass reveal-up" data-category="wordpress">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#7c3aed33,#2563eb22)">
+              <i class="fas fa-dumbbell" style="font-size:3rem;color:#7c3aed"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm btn-primary ripple" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="https://github.com/hafizobaidullah-dev" class="btn btn-sm btn-outline ripple" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Gym AI Assistant Plugin</h3>
+            <p class="project-desc">AI-ready fitness assistant plugin for WordPress, architected for future AI model integration and offering personalized workout guidance and tracking.</p>
+            <div class="project-tags">
+              <span class="tech-tag">PHP</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">AI-Ready</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Numbers that matter</span>
+        <h2 class="section-title">My <span class="gradient-text">Achievements</span></h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card glass reveal-up">
+          <div class="ach-icon"><i class="fas fa-star"></i></div>
+          <div class="ach-counter" data-target="3.76" data-decimal="2">0</div>
+          <div class="ach-label">CGPA</div>
+          <div class="ach-sub">Out of 4.00</div>
+        </div>
+        <div class="achievement-card glass reveal-up">
+          <div class="ach-icon"><i class="fas fa-award"></i></div>
+          <div class="ach-counter" data-target="50" data-suffix="%">0</div>
+          <div class="ach-label">Merit Scholarship</div>
+          <div class="ach-sub">University of Central Punjab</div>
+        </div>
+        <div class="achievement-card glass reveal-up">
+          <div class="ach-icon"><i class="fas fa-code"></i></div>
+          <div class="ach-counter" data-target="6" data-suffix="+">0</div>
+          <div class="ach-label">Projects Completed</div>
+          <div class="ach-sub">Real-world applications</div>
+        </div>
+        <div class="achievement-card glass reveal-up">
+          <div class="ach-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="ach-counter" data-target="4" data-suffix="th">0</div>
+          <div class="ach-label">Semester</div>
+          <div class="ach-sub">Currently enrolled</div>
+        </div>
+        <div class="achievement-card glass reveal-up">
+          <div class="ach-icon"><i class="fas fa-fire"></i></div>
+          <div class="ach-counter" data-target="100" data-suffix="%">0</div>
+          <div class="ach-label">Passion for Learning</div>
+          <div class="ach-sub">Always growing</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CORE STRENGTHS ===== -->
+  <section class="section section-alt" id="strengths">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">What defines me</span>
+        <h2 class="section-title">Core <span class="gradient-text">Strengths</span></h2>
+      </div>
+      <div class="strengths-grid">
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-brain"></i></div>
+          <h4>Problem Solving</h4>
+          <p>Breaking down complex challenges into manageable steps and crafting elegant solutions.</p>
+        </div>
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-chart-line"></i></div>
+          <h4>Analytical Thinking</h4>
+          <p>Evaluating systems and data carefully before making decisions to ensure the best outcomes.</p>
+        </div>
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-bolt"></i></div>
+          <h4>Fast Learner</h4>
+          <p>Picking up new technologies, frameworks, and concepts quickly without compromising depth.</p>
+        </div>
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-users"></i></div>
+          <h4>Team Collaboration</h4>
+          <p>Working effectively in teams, communicating clearly, and supporting shared goals.</p>
+        </div>
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-sync-alt"></i></div>
+          <h4>Continuous Learning</h4>
+          <p>Committed to staying current with the ever-evolving landscape of software development.</p>
+        </div>
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-cogs"></i></div>
+          <h4>Software Development</h4>
+          <p>Engineering structured, maintainable, and efficient software from concept to delivery.</p>
+        </div>
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-globe"></i></div>
+          <h4>Web Development</h4>
+          <p>Creating visually compelling and functionally robust websites and web applications.</p>
+        </div>
+        <div class="strength-card glass reveal-up">
+          <div class="str-icon"><i class="fas fa-lightbulb"></i></div>
+          <h4>Creative Thinking</h4>
+          <p>Bringing fresh perspectives and innovative ideas to every project I work on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Currently working on</span>
+        <h2 class="section-title">My <span class="gradient-text">Journey</span></h2>
+      </div>
+      <div class="experience-grid">
+        <div class="exp-card glass reveal-left">
+          <div class="exp-icon"><i class="fab fa-react"></i></div>
+          <div class="exp-body">
+            <span class="exp-status">Active</span>
+            <h4>Learning React.js</h4>
+            <p>Mastering component-based architecture, hooks, state management, and building interactive user interfaces with React.</p>
+          </div>
+        </div>
+        <div class="exp-card glass reveal-right">
+          <div class="exp-icon"><i class="fab fa-node-js"></i></div>
+          <div class="exp-body">
+            <span class="exp-status">Active</span>
+            <h4>Learning Node.js</h4>
+            <p>Exploring server-side JavaScript, REST APIs, Express.js, and backend architecture fundamentals.</p>
+          </div>
+        </div>
+        <div class="exp-card glass reveal-left">
+          <div class="exp-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="exp-body">
+            <span class="exp-status">Building</span>
+            <h4>Full Stack Applications</h4>
+            <p>Combining front-end and back-end skills to build complete, end-to-end web applications that solve real problems.</p>
+          </div>
+        </div>
+        <div class="exp-card glass reveal-right">
+          <div class="exp-icon"><i class="fab fa-wordpress"></i></div>
+          <div class="exp-body">
+            <span class="exp-status">Building</span>
+            <h4>WordPress Plugins</h4>
+            <p>Developing custom PHP-based WordPress plugins that extend platform capabilities and deliver value to users.</p>
+          </div>
+        </div>
+        <div class="exp-card glass reveal-left">
+          <div class="exp-icon"><i class="fas fa-rocket"></i></div>
+          <div class="exp-body">
+            <span class="exp-status">Ongoing</span>
+            <h4>Real World Projects</h4>
+            <p>Building production-grade software that solves genuine problems — from inventory systems to e-commerce platforms.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Let's work together</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-item glass">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Location</span>
+              <span class="ci-value">Rawalpindi, Pakistan</span>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Phone</span>
+              <a href="tel:+923355090808" class="ci-value">+92 335 5090808</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">Email</span>
+              <a href="mailto:obaidullahshafique654@gmail.com" class="ci-value">obaidullahshafique654@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="ci-icon"><i class="fab fa-linkedin"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/hafiz-obaidullah-38b2b3417" target="_blank" class="ci-value">linkedin.com/in/hafiz-obaidullah</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="ci-icon"><i class="fab fa-github"></i></div>
+            <div class="ci-text">
+              <span class="ci-label">GitHub</span>
+              <a href="https://github.com/hafizobaidullah-dev" target="_blank" class="ci-value">github.com/hafizobaidullah-dev</a>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://github.com/hafizobaidullah-dev" target="_blank" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/hafiz-obaidullah-38b2b3417" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:obaidullahshafique654@gmail.com" class="social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+923355090808" class="social-btn" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="off" />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="off" />
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full ripple" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">HO<span class="logo-dot"></span></div>
+            <p class="footer-tagline">Building Modern Web Applications & Software Solutions from Pakistan.</p>
+            <div class="footer-social">
+              <a href="https://github.com/hafizobaidullah-dev" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://linkedin.com/in/hafiz-obaidullah-38b2b3417" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+              <a href="mailto:obaidullahshafique654@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#projects">Web Development</a></li>
+              <li><a href="#projects">WordPress Plugins</a></li>
+              <li><a href="#projects">C++ Applications</a></li>
+              <li><a href="#contact">Collaboration</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact-mini">
+            <h5>Contact</h5>
+            <p><i class="fas fa-map-marker-alt"></i> Rawalpindi, Pakistan</p>
+            <p><i class="fas fa-envelope"></i> obaidullahshafique654@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +92 335 5090808</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Hafiz Obaidullah. All rights reserved.</p>
+        <p>Designed & Developed by <span class="gradient-text">Hafiz Obaidullah</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== FAB ===== -->
+  <div class="fab" id="fab">
+    <button class="fab-main" aria-label="Quick actions"><i class="fas fa-plus"></i></button>
+    <div class="fab-options">
+      <a href="#contact" class="fab-option" title="Contact"><i class="fas fa-envelope"></i></a>
+      <a href="https://github.com/hafizobaidullah-dev" target="_blank" class="fab-option" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/in/hafiz-obaidullah-38b2b3417" target="_blank" class="fab-option" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
